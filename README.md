@@ -8,7 +8,14 @@
 - des photos du geste pour chaque styles ou compositeur(ou image animees courtes)
 - des compositeur et des styles
 - apprendre le style par les images
-- 
+
+côté timbre et arceht
+_
+- schelleng , guettler, paltte sonore
+
+côté neuro
+-
+
 
 
 | type app | yes  or no |
