@@ -1165,7 +1165,7 @@ Définition reprise: l'orchestration, c'est le choix, la combinaison et/ou la ju
 
 DEBUSSY, RAVEL, WEBERN - Le timbre devient structure
 
-Chudy, M. (2016) - Thèse, Queen any Talent - Discriminating music performers by timbre: On the relation between instrumental gesture, tone quality and perception in classical cello performance
+Chudy, M. (2016) - Thèse, Queen Mary - Discriminating music performers by timbre: On the relation between instrumental gesture, tone quality and perception in classical cello performance
 
 Question: est-il possible de discriminer les interprètes par le timbre ?
 
@@ -1546,7 +1546,7 @@ The Orchestral Revolution: Haydn and the Technologies of Timbre
 > Haydn: orchestration = choix, combinaison, juxtaposition des timbres. Timbre en relation.
 
 Chudy, M. (2016)
-Discriminating music performers by timbre, Thèse, Queen any Talent
+Discriminating music performers by timbre, Thèse, Queen Mary
 
 > Debussy, Ravel, Webern, Klangfarbenmelodie. Timbre devient structure musicale, pas juste décoration.
 
@@ -1931,7 +1931,7 @@ Bow Articulations in Mozart and Beethoven, Thèse DMA, CUNY
 > Mozart K.305, K.454, Beethoven Op.12, Op.96. Vers cantabile, bel canto, changements d'archet sans couture.
 
 Chudy, M. (2016)
-Discriminating music performers by timbre, Thèse, Queen any Talent
+Discriminating music performers by timbre, Thèse, Queen Mary
 
 > Debussy, Ravel, Webern, Klangfarbenmelodie. Timbre devient structure musicale, pas juste décoration.
 
@@ -2072,7 +2072,7 @@ Color and Tone, Masterclass
 > Couleur = dynamique + vitesse + pression + direction + quantité d'archet. Bach = pur, pas de slides. Tchaïkovski, Brahms = grand style. Il pense en couleurs, pas en Hertz.
 
 Chudy, M. (2016)
-Discriminating performers by timbre, Thèse, Queen any Talent
+Discriminating performers by timbre, Thèse, Queen Mary
 
 > Debussy, Ravel, Webern, Klangfarbenmelodie: le timbre devient la mélodie. L'artiste pense "cette note = cette couleur", pas "cette note = cette hauteur".
 
@@ -2179,7 +2179,7 @@ Expressive fingering in Beethoven
 > Beethoven: portamento, una corda, même doigt. Il cherchait de nouveaux timbres, l'égalité de son. Le bon timbre chez Beethoven = celui qui cherche, qui ose.
 
 Chudy, M. (2016)
-Discriminating performers by timbre, Thèse, Queen any Talent
+Discriminating performers by timbre, Thèse, Queen Mary
 
 > Debussy, Ravel, Webern, Klangfarbenmelodie. Chez eux, le timbre = la structure. Changer de timbre = changer de personnage, changer de section. Le timbre dit où on est dans le morceau.
 
@@ -2317,7 +2317,7 @@ Expressive fingering in Beethoven
 > Beethoven: phrases longues, qui cherchent, portamento, même doigt pour garder le même timbre sur toute la phrase. Le timbre ne change pas au milieu d'une idée, il tient.
 
 Chudy, M. (2016)
-Discriminating performers by timbre, Thèse, Queen any Talent
+Discriminating performers by timbre, Thèse, Queen Mary
 
 > Debussy, Ravel, Webern, Klangfarbenmelodie. Chez eux, chaque note peut être une nouvelle couleur. La phrase n'est pas une ligne, c'est une succession de couleurs. L'analyse = découper en couleurs, pas en notes.
 
@@ -2636,7 +2636,7 @@ Perceptual Studies of Violin Body Damping and Vibrato, Journal of the Acoustical
 > Résonance = timbre. Bach = timbre qui résonne, qui dure, qui se superpose, comme dans une église. Mozart = timbre qui s'éteint vite, qui est clair, qui ne se superpose pas. L'artiste reconnaît la résonance du style.
 
 Chudy, M. (2016)
-Discriminating performers by timbre, Thèse, Queen any Talent
+Discriminating performers by timbre, Thèse, Queen Mary
 
 > Debussy, Ravel, Webern = Klangfarbenmelodie, le timbre change à chaque note. Bach et Mozart = timbre qui reste stable sur une phrase. Mais Bach = timbre dense, Mozart = timbre clair. La densité te dit qui c'est.
 
@@ -2823,7 +2823,7 @@ The Orchestral Revolution: Haydn and the Technologies of Timbre, Cambridge Unive
 > Le timbre est un outil qui voyage d'un compositeur à l'autre. Le picchettato naît chez Paganini, il est repris par Bazzini, Wieniawski, Sarasate. Même technique, même timbre, nouveau morceau.
 
 Chudy, M. (2016)
-Discriminating performers by timbre, Thèse, Queen any Talent
+Discriminating performers by timbre, Thèse, Queen Mary
 
 > Le timbre est une signature. Le picchettato est une signature de virtuosité du 19e siècle. Quand tu entends ce timbre sec et rebondissant, tu sais que c'est du 19e siècle virtuose, même sans connaître le morceau.
 
@@ -12047,7 +12047,7 @@ Applied Sciences, 10, 3987
 La différence, c'est le vibrato, pas le beau son
 Zhao & Sandler, 2021
 Violinist identification based on vibrato features
-EUSIPCO 2021, Queen any Talent University of London
+EUSIPCO 2021, Queen Mary University of London
 
 > "As a ubiquitous expressive element in violin music, vibrato contains important information about the performers' interpretation."
 > "Every violinist brings an individual style to the performance leading to variations in tempo, intensity and vibrato."
@@ -18556,7 +18556,7 @@ Applied Sciences, 10, 3987
 La différence, c'est le vibrato, pas le beau son
 Zhao & Sandler, 2021
 Violinist identification based on vibrato features
-EUSIPCO 2021, Queen any Talent University of London
+EUSIPCO 2021, Queen Mary University of London
 
 > "As a ubiquitous expressive element in violin music, vibrato contains important information about the performers' interpretation."
 > "Every violinist brings an individual style to the performance leading to variations in tempo, intensity and vibrato."
